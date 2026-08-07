@@ -1,0 +1,7 @@
+services:
+  webapp:
+    image: verwo-logistics-scan-me:latest
+    container_name: scan-me
+    restart: unless-stopped
+    ports:
+      - "8080:80"
