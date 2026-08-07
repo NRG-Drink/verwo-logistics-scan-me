@@ -214,6 +214,7 @@ const addEventListenersScan = () => {
         timer = setTimeout(() => {
             processScan(scanData);
             event.target.value = ''; // Clear the input after processing
+            inputScan.focus(); // Refocus the input field for the next scan
         }, debounceTime);
     });
 
