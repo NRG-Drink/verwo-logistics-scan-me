@@ -103,7 +103,6 @@ const parseAfterSER = (data) => {
     }
 
     console.log('Parsed using SER parser:', number);
-    // return checkNumberOrNull(number);
     return number;
 }
 
@@ -180,7 +179,7 @@ const processScan = (data) => {
 }
 
 const renderScan = (index, vIndex, number, rawData, idDuplicate, isFound) => {
-    return `<tr class="${vIndex ? '' : 'error'} ${idDuplicate ? ' duplicate' : ''} data-row="${index}">
+    return `<tr class="${vIndex ? '' : 'error'} ${idDuplicate ? ' duplicate' : ''}" data-row="${index}">
                 <td>${String(index).padStart(3, '0')}</td>
                 <td>${vIndex === undefined ? '---' : String(vIndex).padStart(3, '0')}</td>
                 <td>${number}</td>
@@ -195,7 +194,7 @@ const renderScans = () => {
     }
 
     hidePlaceholderTable();
-    results.sort((a, b) => b.index - a.index); // Sort by index to maintain the original order
+    results.sort((a, b) => b.index - a.index);
     resultTableData.innerHTML = ''; // Clear previous results
     for (const result of results) {
         const renderedRow = renderScan(result.index, result.vIndex, result.idNumber, result.rawData, result.isDuplicate, result.isFound);

@@ -165,12 +165,12 @@ footer {
 .footer-link {
   display: flex;
   align-items: center;
+}
 
-  & img {
-    margin-right: 5px;
-    height: 1.5rem;
-    background-color: white;
-  }
+.footer-link img {
+  margin-right: 5px;
+  height: 1.5rem;
+  background-color: white;
 }
 
 /* Legend Styles */
